@@ -1,6 +1,6 @@
 # chip8-emulator
 
-[![CI](https://github.com/neubauerlukas207-cell/chip8-emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/chip8-emulator/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/chip8-emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/chip8-emulator/actions/workflows/ci.yml)
 
 Emulátor virtuálního stroje **CHIP-8** v C11. Jádro je knihovna **bez jakéhokoli I/O**, nad ní stojí frontend v terminálu (ANSI) a volitelně okno v **SDL2**. K emulátoru patří **disassembler**, malý **assembler** v Pythonu a vlastní demo ROM. V repozitáři nejsou žádné ROMky třetích stran.
 
